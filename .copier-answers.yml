@@ -1,0 +1,19 @@
+# Changes here will be overwritten by Copier
+_commit: 477d618
+_src_path: git@github.com:amaldas-interloid/fastapi-starter-template.git
+access_token_expire_minutes: 30
+db_driver: postgresql+asyncpg
+db_host: localhost
+db_name: integration_test_db
+db_port: 5432
+db_user: postgres
+enable_auth: true
+enable_tenancy: true
+jwt_algorithm: HS256
+package_manager: uv
+package_name: bootstrap_integration_test
+project_description: End-to-end main-develop branching test
+project_name: Bootstrap Integration Test
+project_slug: orb-integration-bootstrap-main-develop-20261215
+python_version: '3.12'
+refresh_token_expire_days: 7
